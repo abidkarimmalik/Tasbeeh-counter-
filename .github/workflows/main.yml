@@ -15,7 +15,8 @@ jobs:
       - name: Unzip project
         run: |
           mkdir -p project
-          unzip -o TasbeehCounterAndroid.zip -d project
+          unzip -o "TasbeehCounterAndroid (2).zip" -d project
+          
           ls -la project
 
       - name: Set up JDK 17
